@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Perfumes",
+  "description": "A premium and modern perfume e-commerce store with interactive scent visualizers, user dashboards, shopping cart management, persistent Firestore database, and complete administrator capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
